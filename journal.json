@@ -1,5 +1,5 @@
 {
-  "lastSession": "30/11/2026",
+  "lastSession": "01/12/2026",
   "equity": 686313.94,
   "positions": [
     {
@@ -27,9 +27,9 @@
       "entry": 265,
       "qty": 311,
       "invested": 82415,
-      "daysSinceTrigger": 13,
+      "daysSinceTrigger": 14,
       "triggerDate": "9 Nov",
-      "curPnlPct": 7.62
+      "curPnlPct": 5.19
     },
     {
       "picked": "4 Nov",
@@ -56,9 +56,9 @@
       "entry": 167.7,
       "qty": 492,
       "invested": 82508.4,
-      "daysSinceTrigger": 13,
+      "daysSinceTrigger": 14,
       "triggerDate": "9 Nov",
-      "curPnlPct": 4.07
+      "curPnlPct": 4.28
     },
     {
       "picked": "26 Nov",
@@ -76,10 +76,10 @@
       "entry": 381.3,
       "qty": 107,
       "invested": 40799.1,
-      "daysSinceTrigger": 1,
+      "daysSinceTrigger": 2,
       "triggerDate": "27 Nov",
       "booked": true,
-      "curPnlPct": 10.14
+      "curPnlPct": 13.18
     },
     {
       "picked": "26 Nov",
@@ -97,9 +97,9 @@
       "entry": 1269,
       "qty": 64,
       "invested": 81216,
-      "daysSinceTrigger": 1,
+      "daysSinceTrigger": 2,
       "triggerDate": "27 Nov",
-      "curPnlPct": 1.8
+      "curPnlPct": 0.15
     },
     {
       "picked": "30 Nov",
@@ -112,8 +112,13 @@
       "pivot": 725,
       "sl": 692.3,
       "fund": null,
-      "entryStatus": "pending",
-      "daysWaiting": 0
+      "entryStatus": "open",
+      "daysWaiting": 0,
+      "entry": 725,
+      "qty": 227,
+      "invested": 164575,
+      "daysSinceTrigger": 0,
+      "triggerDate": "1 Dec"
     },
     {
       "picked": "30 Nov",
@@ -125,6 +130,39 @@
       "sizePct": 24,
       "pivot": 1856,
       "sl": 1772,
+      "fund": null,
+      "entryStatus": "open",
+      "daysWaiting": 0,
+      "entry": 1856,
+      "qty": 88,
+      "invested": 163328,
+      "daysSinceTrigger": 0,
+      "triggerDate": "1 Dec"
+    },
+    {
+      "picked": "1 Dec",
+      "pickedTs": 1796096700,
+      "symbol": "SANGAMIND",
+      "sector": "Textiles",
+      "gear": 4,
+      "fullSize": 24,
+      "sizePct": 24,
+      "pivot": 713,
+      "sl": 680.9,
+      "fund": null,
+      "entryStatus": "pending",
+      "daysWaiting": 0
+    },
+    {
+      "picked": "1 Dec",
+      "pickedTs": 1796096700,
+      "symbol": "ALIVUS",
+      "sector": "Healthcare",
+      "gear": 4,
+      "fullSize": 24,
+      "sizePct": 24,
+      "pivot": 1468,
+      "sl": 1405,
       "fund": null,
       "entryStatus": "pending",
       "daysWaiting": 0
@@ -2284,7 +2322,7 @@
     }
   ],
   "backtestedAt": "2026-08-10T18:55:11.967Z",
-  "lastBhav": "30/11/2026",
+  "lastBhav": "01/12/2026",
   "backtestWindow": 600000,
   "startCapital": 600000,
   "sizeByGear": [
@@ -2296,82 +2334,13 @@
   ],
   "watchTrack": {
     "names": {
-      "PPLPHARMA": {
-        "firstSeen": 1794198600,
-        "firstSeenLabel": "9 Nov",
-        "pivot": 250.4,
-        "sl": 239.1,
-        "sector": "Healthcare",
-        "sessions": 14,
-        "crossed": true,
-        "maxHighPct": 1.4,
-        "fund": {
-          "matchCount": 2,
-          "outOf": 3,
-          "growth": false,
-          "reaction": true,
-          "growthPct": -13,
-          "growthTag": "YoY",
-          "reactionPct": 17.15,
-          "quarter": "30 Sep 2026"
-        },
-        "lastSeen": 1794455100,
-        "crossedTs": 1794800700,
-        "crossedInSessions": 5
-      },
-      "ORIENTELEC": {
-        "firstSeen": 1794198600,
-        "firstSeenLabel": "9 Nov",
-        "pivot": 205.3,
-        "sl": 196.1,
-        "sector": "Consumer Durables",
-        "sessions": 14,
-        "crossed": true,
-        "maxHighPct": 1.16,
-        "fund": {
-          "matchCount": 3,
-          "outOf": 3,
-          "growth": true,
-          "reaction": true,
-          "growthPct": 124,
-          "growthTag": "YoY",
-          "reactionPct": 1.91,
-          "quarter": "30 Sep 2026"
-        },
-        "lastSeen": 1794198600,
-        "crossedTs": 1794371400,
-        "crossedInSessions": 2
-      },
-      "SHREEJISPG": {
-        "firstSeen": 1794198600,
-        "firstSeenLabel": "9 Nov",
-        "pivot": 899.5,
-        "sl": 859,
-        "sector": "Services",
-        "sessions": 14,
-        "crossed": true,
-        "maxHighPct": 5.05,
-        "fund": {
-          "matchCount": 1,
-          "outOf": 3,
-          "growth": false,
-          "reaction": false,
-          "growthPct": 2,
-          "growthTag": "QoQ",
-          "reactionPct": -7.9,
-          "quarter": "30 Jun 2026"
-        },
-        "lastSeen": 1794800700,
-        "crossedTs": 1794541500,
-        "crossedInSessions": 4
-      },
       "MAHLOG": {
         "firstSeen": 1794371400,
         "firstSeenLabel": "11 Nov",
         "pivot": 444.6,
         "sl": 424.6,
         "sector": "Logistics / Shipping",
-        "sessions": 13,
+        "sessions": 14,
         "crossed": false,
         "maxHighPct": 0,
         "fund": {
@@ -2392,9 +2361,9 @@
         "pivot": 70.1,
         "sl": 66.9,
         "sector": "Diversified",
-        "sessions": 13,
+        "sessions": 14,
         "crossed": true,
-        "maxHighPct": 1.7,
+        "maxHighPct": 4.85,
         "fund": {
           "matchCount": 1,
           "outOf": 3,
@@ -2415,7 +2384,7 @@
         "pivot": 2239,
         "sl": 2138,
         "sector": "Metals & Mining",
-        "sessions": 13,
+        "sessions": 14,
         "crossed": true,
         "maxHighPct": 3.27,
         "fund": {
@@ -2438,7 +2407,7 @@
         "pivot": 4045,
         "sl": 3863,
         "sector": "Healthcare",
-        "sessions": 13,
+        "sessions": 14,
         "crossed": true,
         "maxHighPct": 2.98,
         "fund": {
@@ -2461,7 +2430,7 @@
         "pivot": 320.2,
         "sl": 305.8,
         "sector": "Consumer Durables",
-        "sessions": 12,
+        "sessions": 13,
         "crossed": true,
         "maxHighPct": 8.35,
         "fund": {
@@ -2484,9 +2453,9 @@
         "pivot": 1086,
         "sl": 1037,
         "sector": "Capital Goods",
-        "sessions": 12,
+        "sessions": 13,
         "crossed": true,
-        "maxHighPct": 2.23,
+        "maxHighPct": 5.43,
         "fund": {
           "matchCount": 2,
           "outOf": 3,
@@ -2507,9 +2476,9 @@
         "pivot": 801,
         "sl": 765,
         "sector": "Capital Goods",
-        "sessions": 12,
+        "sessions": 13,
         "crossed": true,
-        "maxHighPct": 1.37,
+        "maxHighPct": 3.43,
         "fund": {
           "matchCount": 1,
           "outOf": 3,
@@ -2530,7 +2499,7 @@
         "pivot": 353.5,
         "sl": 341.1,
         "sector": "Financial Services",
-        "sessions": 12,
+        "sessions": 13,
         "crossed": true,
         "maxHighPct": 2.4,
         "fund": {
@@ -2553,7 +2522,7 @@
         "pivot": 928.5,
         "sl": 886.7,
         "sector": "Metals & Mining",
-        "sessions": 12,
+        "sessions": 13,
         "crossed": true,
         "maxHighPct": 35.1,
         "fund": {
@@ -2576,7 +2545,7 @@
         "pivot": 820,
         "sl": 783.1,
         "sector": "Media & Entertainment",
-        "sessions": 11,
+        "sessions": 12,
         "crossed": true,
         "maxHighPct": 1.77,
         "fund": {
@@ -2599,7 +2568,7 @@
         "pivot": 366.7,
         "sl": 350.2,
         "sector": "New Age / Internet",
-        "sessions": 11,
+        "sessions": 12,
         "crossed": true,
         "maxHighPct": 0.44,
         "fund": {
@@ -2622,7 +2591,7 @@
         "pivot": 2241,
         "sl": 2140,
         "sector": "Consumer Durables",
-        "sessions": 11,
+        "sessions": 12,
         "crossed": true,
         "maxHighPct": 1.74,
         "fund": {
@@ -2645,7 +2614,7 @@
         "pivot": 1085,
         "sl": 1036,
         "sector": "Healthcare",
-        "sessions": 10,
+        "sessions": 11,
         "crossed": true,
         "maxHighPct": 4.95,
         "fund": null,
@@ -2659,7 +2628,7 @@
         "pivot": 240,
         "sl": 229.2,
         "sector": "Realty",
-        "sessions": 10,
+        "sessions": 11,
         "crossed": true,
         "maxHighPct": 0.63,
         "fund": null,
@@ -2673,7 +2642,7 @@
         "pivot": 497.9,
         "sl": 475.4,
         "sector": "NBFC / Finance",
-        "sessions": 10,
+        "sessions": 11,
         "crossed": true,
         "maxHighPct": 6.91,
         "fund": null,
@@ -2687,7 +2656,7 @@
         "pivot": 760,
         "sl": 725.8,
         "sector": "Capital Markets",
-        "sessions": 10,
+        "sessions": 11,
         "crossed": true,
         "maxHighPct": 15.13,
         "fund": null,
@@ -2701,7 +2670,7 @@
         "pivot": 902.6,
         "sl": 862,
         "sector": "Hotels / Travel",
-        "sessions": 10,
+        "sessions": 11,
         "crossed": true,
         "maxHighPct": 2.56,
         "fund": null,
@@ -2715,7 +2684,7 @@
         "pivot": 577.3,
         "sl": 551.3,
         "sector": "Automobile and Auto Components",
-        "sessions": 10,
+        "sessions": 11,
         "crossed": true,
         "maxHighPct": 1.99,
         "fund": null,
@@ -2729,11 +2698,11 @@
         "pivot": 1075,
         "sl": 1027,
         "sector": "Healthcare",
-        "sessions": 9,
+        "sessions": 10,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
-        "lastSeen": 1795578300
+        "lastSeen": 1796096700
       },
       "JASH": {
         "firstSeen": 1794887100,
@@ -2741,7 +2710,7 @@
         "pivot": 567,
         "sl": 541.5,
         "sector": "Capital Goods",
-        "sessions": 9,
+        "sessions": 10,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
@@ -2753,7 +2722,7 @@
         "pivot": 267.5,
         "sl": 255.5,
         "sector": "Textiles",
-        "sessions": 9,
+        "sessions": 10,
         "crossed": true,
         "maxHighPct": 9.87,
         "fund": null,
@@ -2767,7 +2736,7 @@
         "pivot": 981.8,
         "sl": 937.7,
         "sector": "Information Technology",
-        "sessions": 9,
+        "sessions": 10,
         "crossed": true,
         "maxHighPct": 2.36,
         "fund": null,
@@ -2781,7 +2750,7 @@
         "pivot": 300.5,
         "sl": 287,
         "sector": "Construction",
-        "sessions": 8,
+        "sessions": 9,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
@@ -2793,7 +2762,7 @@
         "pivot": 696.5,
         "sl": 665.2,
         "sector": "Consumer Services",
-        "sessions": 8,
+        "sessions": 9,
         "crossed": true,
         "maxHighPct": 3.89,
         "fund": null,
@@ -2807,7 +2776,7 @@
         "pivot": 304,
         "sl": 290.3,
         "sector": "Services",
-        "sessions": 8,
+        "sessions": 9,
         "crossed": true,
         "maxHighPct": 4.9,
         "fund": null,
@@ -2821,7 +2790,7 @@
         "pivot": 181.3,
         "sl": 173.1,
         "sector": "Oil Gas & Consumable Fuels",
-        "sessions": 8,
+        "sessions": 9,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
@@ -2833,7 +2802,7 @@
         "pivot": 424.9,
         "sl": 405.8,
         "sector": "Textiles",
-        "sessions": 7,
+        "sessions": 8,
         "crossed": true,
         "maxHighPct": 14.62,
         "fund": null,
@@ -2847,9 +2816,9 @@
         "pivot": 379.6,
         "sl": 362.5,
         "sector": "Metals & Mining",
-        "sessions": 7,
+        "sessions": 8,
         "crossed": true,
-        "maxHighPct": 17.98,
+        "maxHighPct": 19.52,
         "fund": null,
         "lastSeen": 1795059900,
         "crossedTs": 1795405500,
@@ -2861,7 +2830,7 @@
         "pivot": 144,
         "sl": 137.5,
         "sector": "NBFC / Finance",
-        "sessions": 7,
+        "sessions": 8,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
@@ -2873,7 +2842,7 @@
         "pivot": 958.8,
         "sl": 915.7,
         "sector": "PSU Banks",
-        "sessions": 7,
+        "sessions": 8,
         "crossed": true,
         "maxHighPct": 0.59,
         "fund": null,
@@ -2887,7 +2856,7 @@
         "pivot": 420,
         "sl": 401.1,
         "sector": "Financial Services",
-        "sessions": 7,
+        "sessions": 8,
         "crossed": true,
         "maxHighPct": 1.77,
         "fund": null,
@@ -2901,9 +2870,9 @@
         "pivot": 2714,
         "sl": 2600,
         "sector": "Healthcare",
-        "sessions": 6,
+        "sessions": 7,
         "crossed": true,
-        "maxHighPct": 4.9,
+        "maxHighPct": 7.81,
         "fund": null,
         "lastSeen": 1795664700,
         "crossedTs": 1795578300,
@@ -2915,9 +2884,9 @@
         "pivot": 3600,
         "sl": 3438,
         "sector": "Chemicals",
-        "sessions": 6,
+        "sessions": 7,
         "crossed": true,
-        "maxHighPct": 3.17,
+        "maxHighPct": 3.53,
         "fund": null,
         "lastSeen": 1796010300,
         "crossedTs": 1795405500,
@@ -2929,7 +2898,7 @@
         "pivot": 849,
         "sl": 810.8,
         "sector": "Capital Markets",
-        "sessions": 6,
+        "sessions": 7,
         "crossed": true,
         "maxHighPct": 1.94,
         "fund": null,
@@ -2943,9 +2912,9 @@
         "pivot": 706.7,
         "sl": 674.9,
         "sector": "Consumer Services",
-        "sessions": 6,
+        "sessions": 7,
         "crossed": true,
-        "maxHighPct": 1.38,
+        "maxHighPct": 2.29,
         "fund": null,
         "lastSeen": 1795146300,
         "crossedTs": 1796010300,
@@ -2957,9 +2926,9 @@
         "pivot": 597.7,
         "sl": 570.8,
         "sector": "Textiles",
-        "sessions": 5,
+        "sessions": 6,
         "crossed": true,
-        "maxHighPct": 11.59,
+        "maxHighPct": 11.93,
         "fund": null,
         "lastSeen": 1795405500,
         "crossedTs": 1796010300,
@@ -2971,7 +2940,7 @@
         "pivot": 130.4,
         "sl": 124.5,
         "sector": "Chemicals",
-        "sessions": 5,
+        "sessions": 6,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
@@ -2983,9 +2952,9 @@
         "pivot": 1193,
         "sl": 1140,
         "sector": "Information Technology",
-        "sessions": 5,
+        "sessions": 6,
         "crossed": true,
-        "maxHighPct": 1.8,
+        "maxHighPct": 4.27,
         "fund": null,
         "lastSeen": 1796010300,
         "crossedTs": 1796010300,
@@ -2997,7 +2966,7 @@
         "pivot": 2079,
         "sl": 1985,
         "sector": "Healthcare",
-        "sessions": 5,
+        "sessions": 6,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
@@ -3009,7 +2978,7 @@
         "pivot": 378.1,
         "sl": 361.1,
         "sector": "Consumer Durables",
-        "sessions": 5,
+        "sessions": 6,
         "crossed": true,
         "maxHighPct": 2.51,
         "fund": null,
@@ -3023,11 +2992,11 @@
         "pivot": 1840,
         "sl": 1757,
         "sector": "Healthcare",
-        "sessions": 4,
+        "sessions": 5,
         "crossed": true,
-        "maxHighPct": 0.86,
+        "maxHighPct": 1.87,
         "fund": null,
-        "lastSeen": 1795751100,
+        "lastSeen": 1796096700,
         "crossedTs": 1796010300,
         "crossedInSessions": 4
       },
@@ -3037,7 +3006,7 @@
         "pivot": 382.2,
         "sl": 368.3,
         "sector": "Healthcare",
-        "sessions": 4,
+        "sessions": 5,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
@@ -3049,7 +3018,7 @@
         "pivot": 1536,
         "sl": 1467,
         "sector": "Healthcare",
-        "sessions": 4,
+        "sessions": 5,
         "crossed": true,
         "maxHighPct": 0.48,
         "fund": null,
@@ -3063,7 +3032,7 @@
         "pivot": 1500,
         "sl": 1432,
         "sector": "Healthcare",
-        "sessions": 4,
+        "sessions": 5,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
@@ -3075,9 +3044,9 @@
         "pivot": 25415,
         "sl": 24271,
         "sector": "Capital Goods",
-        "sessions": 4,
+        "sessions": 5,
         "crossed": true,
-        "maxHighPct": 2.26,
+        "maxHighPct": 3.42,
         "fund": null,
         "lastSeen": 1795578300,
         "crossedTs": 1795751100,
@@ -3089,11 +3058,11 @@
         "pivot": 622.2,
         "sl": 594.2,
         "sector": "Realty",
-        "sessions": 3,
+        "sessions": 4,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
-        "lastSeen": 1796010300
+        "lastSeen": 1796096700
       },
       "BEML": {
         "firstSeen": 1795664700,
@@ -3101,7 +3070,7 @@
         "pivot": 2110,
         "sl": 2015,
         "sector": "Railways",
-        "sessions": 3,
+        "sessions": 4,
         "crossed": true,
         "maxHighPct": 15.83,
         "fund": null,
@@ -3115,11 +3084,13 @@
         "pivot": 939.1,
         "sl": 897.7,
         "sector": "Fast Moving Consumer Goods",
-        "sessions": 3,
-        "crossed": false,
-        "maxHighPct": 0,
+        "sessions": 4,
+        "crossed": true,
+        "maxHighPct": 0.38,
         "fund": null,
-        "lastSeen": 1795664700
+        "lastSeen": 1795664700,
+        "crossedTs": 1796096700,
+        "crossedInSessions": 4
       },
       "MBAPL": {
         "firstSeen": 1795664700,
@@ -3127,7 +3098,7 @@
         "pivot": 199,
         "sl": 190,
         "sector": "Chemicals",
-        "sessions": 3,
+        "sessions": 4,
         "crossed": true,
         "maxHighPct": 1.41,
         "fund": null,
@@ -3141,7 +3112,7 @@
         "pivot": 14000,
         "sl": 13370,
         "sector": "Capital Goods",
-        "sessions": 2,
+        "sessions": 3,
         "crossed": true,
         "maxHighPct": 6.65,
         "fund": null,
@@ -3155,7 +3126,7 @@
         "pivot": 677,
         "sl": 646.5,
         "sector": "Healthcare",
-        "sessions": 2,
+        "sessions": 3,
         "crossed": true,
         "maxHighPct": 0.28,
         "fund": null,
@@ -3169,11 +3140,13 @@
         "pivot": 175.5,
         "sl": 167.6,
         "sector": "NBFC / Finance",
-        "sessions": 1,
-        "crossed": false,
-        "maxHighPct": 0,
+        "sessions": 2,
+        "crossed": true,
+        "maxHighPct": 0.05,
         "fund": null,
-        "lastSeen": 1796010300
+        "lastSeen": 1796096700,
+        "crossedTs": 1796096700,
+        "crossedInSessions": 2
       },
       "KDDL": {
         "firstSeen": 1796010300,
@@ -3181,11 +3154,11 @@
         "pivot": 4852,
         "sl": 4633,
         "sector": "Consumer Durables",
-        "sessions": 1,
+        "sessions": 2,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
-        "lastSeen": 1796010300
+        "lastSeen": 1796096700
       },
       "MANKIND": {
         "firstSeen": 1796010300,
@@ -3193,11 +3166,13 @@
         "pivot": 2743,
         "sl": 2619,
         "sector": "Healthcare",
-        "sessions": 1,
-        "crossed": false,
-        "maxHighPct": 0,
+        "sessions": 2,
+        "crossed": true,
+        "maxHighPct": 0.24,
         "fund": null,
-        "lastSeen": 1796010300
+        "lastSeen": 1796010300,
+        "crossedTs": 1796096700,
+        "crossedInSessions": 2
       },
       "STARHEALTH": {
         "firstSeen": 1796010300,
@@ -3205,11 +3180,13 @@
         "pivot": 581.1,
         "sl": 555,
         "sector": "Financial Services",
-        "sessions": 1,
-        "crossed": false,
-        "maxHighPct": 0,
+        "sessions": 2,
+        "crossed": true,
+        "maxHighPct": 0.84,
         "fund": null,
-        "lastSeen": 1796010300
+        "lastSeen": 1796010300,
+        "crossedTs": 1796096700,
+        "crossedInSessions": 2
       },
       "UNOMINDA": {
         "firstSeen": 1796010300,
@@ -3217,11 +3194,73 @@
         "pivot": 1410,
         "sl": 1353,
         "sector": "Automobile and Auto Components",
-        "sessions": 1,
+        "sessions": 2,
         "crossed": false,
         "maxHighPct": 0,
         "fund": null,
         "lastSeen": 1796010300
+      },
+      "NAVINFLUOR": {
+        "firstSeen": 1796096700,
+        "firstSeenLabel": "1 Dec",
+        "pivot": 10649,
+        "sl": 10170,
+        "sector": "Chemicals",
+        "sessions": 1,
+        "crossed": false,
+        "maxHighPct": 0,
+        "fund": null,
+        "lastSeen": 1796096700
+      },
+      "ALEMBICLTD": {
+        "firstSeen": 1796096700,
+        "firstSeenLabel": "1 Dec",
+        "pivot": 112.7,
+        "sl": 107.6,
+        "sector": "Realty",
+        "sessions": 1,
+        "crossed": false,
+        "maxHighPct": 0,
+        "fund": null,
+        "lastSeen": 1796096700
+      },
+      "NITINSPIN": {
+        "firstSeen": 1796096700,
+        "firstSeenLabel": "1 Dec",
+        "pivot": 753,
+        "sl": 719.1,
+        "sector": "Textiles",
+        "sessions": 1,
+        "crossed": false,
+        "maxHighPct": 0,
+        "fund": null,
+        "lastSeen": 1796096700
+      },
+      "GLAND": {
+        "firstSeen": 1796096700,
+        "firstSeenLabel": "1 Dec",
+        "pivot": 3512,
+        "sl": 3354,
+        "sector": "Healthcare",
+        "sessions": 1,
+        "crossed": false,
+        "maxHighPct": 0,
+        "fund": null,
+        "lastSeen": 1796096700
+      },
+      "ORIENTHOT": {
+        "firstSeen": 1796096700,
+        "firstSeenLabel": "1 Dec",
+        "pivot": 185,
+        "sl": 176.7,
+        "sector": "Hotels / Travel",
+        "sessions": 1,
+        "crossed": true,
+        "maxHighPct": 0.02,
+        "fund": null,
+        "lastSeen": 1796096700,
+        "crossedTs": 1796096700,
+        "crossedInSessions": 1
       }
     },
     "done": [
@@ -7325,9 +7364,69 @@
           "reactionPct": -3.16,
           "quarter": "30 Sep 2026"
         }
+      },
+      {
+        "symbol": "PPLPHARMA",
+        "sector": "Healthcare",
+        "from": "9 Nov",
+        "crossed": true,
+        "inSessions": 5,
+        "maxHighPct": 1.4,
+        "pivot": 250.4,
+        "sl": 239.1,
+        "fund": {
+          "matchCount": 2,
+          "outOf": 3,
+          "growth": false,
+          "reaction": true,
+          "growthPct": -13,
+          "growthTag": "YoY",
+          "reactionPct": 17.15,
+          "quarter": "30 Sep 2026"
+        }
+      },
+      {
+        "symbol": "ORIENTELEC",
+        "sector": "Consumer Durables",
+        "from": "9 Nov",
+        "crossed": true,
+        "inSessions": 2,
+        "maxHighPct": 1.16,
+        "pivot": 205.3,
+        "sl": 196.1,
+        "fund": {
+          "matchCount": 3,
+          "outOf": 3,
+          "growth": true,
+          "reaction": true,
+          "growthPct": 124,
+          "growthTag": "YoY",
+          "reactionPct": 1.91,
+          "quarter": "30 Sep 2026"
+        }
+      },
+      {
+        "symbol": "SHREEJISPG",
+        "sector": "Services",
+        "from": "9 Nov",
+        "crossed": true,
+        "inSessions": 4,
+        "maxHighPct": 5.05,
+        "pivot": 899.5,
+        "sl": 859,
+        "fund": {
+          "matchCount": 1,
+          "outOf": 3,
+          "growth": false,
+          "reaction": false,
+          "growthPct": 2,
+          "growthTag": "QoQ",
+          "reactionPct": -7.9,
+          "quarter": "30 Jun 2026"
+        }
       }
     ],
-    "updated": "2026-11-30T12:37:00.131Z"
+    "updated": "2026-12-01T16:37:40.688Z"
   },
   "history": [
     {
@@ -7984,11 +8083,25 @@
         "NITINSPIN",
         "SAILIFE"
       ]
+    },
+    {
+      "d": "01/12/2026",
+      "ts": 1796096700,
+      "gear": 4,
+      "sec": [
+        "Defence",
+        "Railways",
+        "Textiles",
+        "Realty"
+      ],
+      "picks": [
+        "SANGAMIND",
+        "ALIVUS"
+      ]
     }
   ],
   "delivLog": {
     "GCSL": {
-      "2026-10-01": 23.32,
       "2026-10-05": 28.08,
       "2026-10-06": 31.38,
       "2026-10-07": 51.95,
@@ -8026,7 +8139,8 @@
       "2026-11-25": 21.92,
       "2026-11-26": 35.14,
       "2026-11-27": 35.52,
-      "2026-11-30": 11.39
+      "2026-11-30": 11.39,
+      "2026-12-01": 14.76
     },
     "INDHOTEL": {
       "2026-10-26": 55.2,
@@ -8052,7 +8166,8 @@
       "2026-11-25": 68.51,
       "2026-11-26": 67.74,
       "2026-11-27": 63.16,
-      "2026-11-30": 65.99
+      "2026-11-30": 65.99,
+      "2026-12-01": 53.2
     },
     "SHUKRAPHAR": {
       "2026-10-27": 14.74,
@@ -8093,7 +8208,8 @@
       "2026-11-25": 29.56,
       "2026-11-26": 36.87,
       "2026-11-27": 23.77,
-      "2026-11-30": 41.48
+      "2026-11-30": 41.48,
+      "2026-12-01": 14.56
     },
     "ATHERENERG": {
       "2026-11-04": 37.67,
@@ -8112,7 +8228,8 @@
       "2026-11-25": 35.8,
       "2026-11-26": 39.35,
       "2026-11-27": 39.01,
-      "2026-11-30": 50.55
+      "2026-11-30": 50.55,
+      "2026-12-01": 31.02
     },
     "SONACOMS": {
       "2026-11-04": 53.68,
@@ -8131,7 +8248,8 @@
       "2026-11-25": 58.52,
       "2026-11-26": 47.79,
       "2026-11-27": 52.64,
-      "2026-11-30": 51.62
+      "2026-11-30": 51.62,
+      "2026-12-01": 56.08
     },
     "MANOMAY": {
       "2026-11-09": 14.22,
@@ -8145,7 +8263,8 @@
       "2026-11-25": 16.03,
       "2026-11-26": 21.06,
       "2026-11-27": 20.77,
-      "2026-11-30": 12.92
+      "2026-11-30": 12.92,
+      "2026-12-01": 17.38
     },
     "NAVINFLUOR": {
       "2026-11-09": 43.48,
@@ -8161,7 +8280,8 @@
       "2026-11-25": 49.44,
       "2026-11-26": 63.19,
       "2026-11-27": 47.51,
-      "2026-11-30": 53.91
+      "2026-11-30": 53.91,
+      "2026-12-01": 44.62
     },
     "SBC": {
       "2026-11-12": 39.82,
@@ -8175,20 +8295,8 @@
       "2026-11-25": 36.06,
       "2026-11-26": 39.14,
       "2026-11-27": 36.07,
-      "2026-11-30": 43.35
-    },
-    "SHREEJISPG": {
-      "2026-11-13": 40.74,
-      "2026-11-16": 33.76,
-      "2026-11-17": 39.14,
-      "2026-11-18": 26.97,
-      "2026-11-19": 49.42,
-      "2026-11-20": 36.33,
-      "2026-11-23": 42.02,
-      "2026-11-25": 30.59,
-      "2026-11-26": 59.25,
-      "2026-11-27": 43.76,
-      "2026-11-30": 27.34
+      "2026-11-30": 43.35,
+      "2026-12-01": 41.51
     },
     "POONAWALLA": {
       "2026-11-18": 50.39,
@@ -8198,7 +8306,8 @@
       "2026-11-25": 39.61,
       "2026-11-26": 47.08,
       "2026-11-27": 43.38,
-      "2026-11-30": 48.85
+      "2026-11-30": 48.85,
+      "2026-12-01": 52.38
     },
     "SHADOWFAX": {
       "2026-11-19": 47.77,
@@ -8207,7 +8316,8 @@
       "2026-11-25": 48.64,
       "2026-11-26": 51.02,
       "2026-11-27": 53.98,
-      "2026-11-30": 68.22
+      "2026-11-30": 68.22,
+      "2026-12-01": 39.26
     },
     "WELSPUNLIV": {
       "2026-11-20": 10.71,
@@ -8215,129 +8325,112 @@
       "2026-11-25": 28,
       "2026-11-26": 20.18,
       "2026-11-27": 43.89,
-      "2026-11-30": 43.64
+      "2026-11-30": 43.64,
+      "2026-12-01": 43.35
     },
     "PDSL": {
       "2026-11-23": 33.62,
       "2026-11-25": 44.78,
       "2026-11-26": 48.8,
       "2026-11-27": 54.56,
-      "2026-11-30": 9.04
+      "2026-11-30": 9.04,
+      "2026-12-01": 27.56
     },
     "PRIVISCL": {
       "2026-11-23": 47.03,
       "2026-11-25": 55.69,
       "2026-11-26": 48.47,
       "2026-11-27": 61.88,
-      "2026-11-30": 63.51
+      "2026-11-30": 63.51,
+      "2026-12-01": 56.26
     },
     "GLENMARK": {
       "2026-11-25": 44.37,
       "2026-11-26": 36.78,
       "2026-11-27": 31.86,
-      "2026-11-30": 63.43
+      "2026-11-30": 63.43,
+      "2026-12-01": 30.91
     },
     "CELLO": {
       "2026-11-25": 61.94,
       "2026-11-26": 51.84,
       "2026-11-27": 55.9,
-      "2026-11-30": 54.94
+      "2026-11-30": 54.94,
+      "2026-12-01": 54.05
     },
     "PTCIL": {
       "2026-11-27": 46.44,
-      "2026-11-30": 51.46
+      "2026-11-30": 51.46,
+      "2026-12-01": 44.35
     },
     "BEML": {
       "2026-11-27": 13.09,
-      "2026-11-30": 16.23
+      "2026-11-30": 16.23,
+      "2026-12-01": 21.27
     },
     "CUPID": {
       "2026-11-27": 43.12,
-      "2026-11-30": 30.4
+      "2026-11-30": 30.4,
+      "2026-12-01": 22.89
     },
     "LODHA": {
       "2026-11-27": 51.7,
-      "2026-11-30": 50.73
+      "2026-11-30": 50.73,
+      "2026-12-01": 56.37
     },
     "THELEELA": {
-      "2026-11-30": 64.21
+      "2026-11-30": 64.21,
+      "2026-12-01": 53.91
     },
     "CYIENT": {
-      "2026-11-30": 51.65
+      "2026-11-30": 51.65,
+      "2026-12-01": 44.95
     },
     "SAILIFE": {
-      "2026-11-30": 46.54
+      "2026-11-30": 46.54,
+      "2026-12-01": 42.46
     },
     "MBAPL": {
-      "2026-11-30": 53.29
+      "2026-11-30": 53.29,
+      "2026-12-01": 55.89
     },
     "DYNAMATECH": {
-      "2026-11-30": 31.02
+      "2026-11-30": 31.02,
+      "2026-12-01": 38.34
     },
     "INDGN": {
-      "2026-11-30": 47.74
+      "2026-11-30": 47.74,
+      "2026-12-01": 54.24
     },
     "ICIL": {
-      "2026-11-30": 10.26
+      "2026-11-30": 10.26,
+      "2026-12-01": 33.45
+    },
+    "MARICO": {
+      "2026-12-01": 62.55
+    },
+    "TFCILTD": {
+      "2026-12-01": 48.32
+    },
+    "MANKIND": {
+      "2026-12-01": 53.85
+    },
+    "STARHEALTH": {
+      "2026-12-01": 59.92
+    },
+    "ORIENTHOT": {
+      "2026-12-01": 33.12
+    },
+    "NITINSPIN": {
+      "2026-12-01": 43.93
+    },
+    "ORIENTELEC": {
+      "2026-12-01": 46.27
     }
   },
   "breakouts": {
-    "updated": "2026-11-30T12:37:02.100Z",
+    "updated": "2026-12-01T16:37:44.920Z",
     "entries": [
-      {
-        "symbol": "PPLPHARMA",
-        "sector": "Healthcare",
-        "pivot": 250.4,
-        "sl": 239.1,
-        "boTs": 1794800700,
-        "source": "watchlist",
-        "fund": {
-          "matchCount": 2,
-          "outOf": 3,
-          "growth": false,
-          "reaction": true,
-          "growthPct": -13,
-          "growthTag": "YoY",
-          "reactionPct": 17.15,
-          "quarter": "30 Sep 2026"
-        }
-      },
-      {
-        "symbol": "ORIENTELEC",
-        "sector": "Consumer Durables",
-        "pivot": 205.3,
-        "sl": 196.1,
-        "boTs": 1794368700,
-        "source": "watchlist",
-        "fund": {
-          "matchCount": 3,
-          "outOf": 3,
-          "growth": true,
-          "reaction": true,
-          "growthPct": 124,
-          "growthTag": "YoY",
-          "reactionPct": 1.91,
-          "quarter": "30 Sep 2026"
-        }
-      },
-      {
-        "symbol": "SHREEJISPG",
-        "sector": "Services",
-        "pivot": 899.5,
-        "sl": 859,
-        "boTs": 1794541500,
-        "source": "watchlist",
-        "fund": {
-          "matchCount": 1,
-          "outOf": 3,
-          "growth": false,
-          "reaction": false,
-          "growthPct": 2,
-          "growthTag": "QoQ",
-          "reactionPct": -7.9,
-          "quarter": "30 Jun 2026"
-        }
-      },
       {
         "symbol": "SBC",
         "sector": "Diversified",
@@ -8762,6 +8855,15 @@
         "fund": null
       },
       {
+        "symbol": "MARICO",
+        "sector": "Fast Moving Consumer Goods",
+        "pivot": 939.1,
+        "sl": 897.7,
+        "boTs": 1796096700,
+        "source": "watchlist",
+        "fund": null
+      },
+      {
         "symbol": "MBAPL",
         "sector": "Chemicals",
         "pivot": 199,
@@ -8785,6 +8887,42 @@
         "pivot": 677,
         "sl": 646.5,
         "boTs": 1796010300,
+        "source": "watchlist",
+        "fund": null
+      },
+      {
+        "symbol": "TFCILTD",
+        "sector": "NBFC / Finance",
+        "pivot": 175.5,
+        "sl": 167.6,
+        "boTs": 1796096700,
+        "source": "watchlist",
+        "fund": null
+      },
+      {
+        "symbol": "MANKIND",
+        "sector": "Healthcare",
+        "pivot": 2743,
+        "sl": 2619,
+        "boTs": 1796096700,
+        "source": "watchlist",
+        "fund": null
+      },
+      {
+        "symbol": "STARHEALTH",
+        "sector": "Financial Services",
+        "pivot": 581.1,
+        "sl": 555,
+        "boTs": 1796096700,
+        "source": "watchlist",
+        "fund": null
+      },
+      {
+        "symbol": "ORIENTHOT",
+        "sector": "Hotels / Travel",
+        "pivot": 185,
+        "sl": 176.7,
+        "boTs": 1796096700,
         "source": "watchlist",
         "fund": null
       },
@@ -11136,6 +11274,24 @@
         }
       },
       {
+        "symbol": "ORIENTELEC",
+        "sector": "Consumer Durables",
+        "pivot": 205.3,
+        "sl": 196.1,
+        "boTs": 1792035900,
+        "source": "watchlist",
+        "fund": {
+          "matchCount": 3,
+          "outOf": 3,
+          "growth": true,
+          "reaction": true,
+          "growthPct": 124,
+          "growthTag": "YoY",
+          "reactionPct": 1.91,
+          "quarter": "30 Sep 2026"
+        }
+      },
+      {
         "symbol": "MANOMAY",
         "sector": "Textiles",
         "pivot": 253,
@@ -11168,6 +11324,24 @@
         "pivot": 1269,
         "sl": 1212,
         "boTs": 1795751100,
+        "source": "trade",
+        "fund": null
+      },
+      {
+        "symbol": "NITINSPIN",
+        "sector": "Textiles",
+        "pivot": 725,
+        "sl": 692.3,
+        "boTs": 1796096700,
+        "source": "trade",
+        "fund": null
+      },
+      {
+        "symbol": "SAILIFE",
+        "sector": "Healthcare",
+        "pivot": 1856,
+        "sl": 1772,
+        "boTs": 1796096700,
         "source": "trade",
         "fund": null
       },
