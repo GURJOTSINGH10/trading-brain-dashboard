@@ -1,6 +1,6 @@
 {
- "note": "POORI NSE EQ list (2419 stocks) — cap tags + sector jahan mile. Scan me bhavcopy turnover se prefilter hota hai. Rebuild: node scripts/build-universe.mjs",
- "builtAt": "2026-11-23T13:31:17.938Z",
+ "note": "POORI NSE EQ list (2429 stocks) — cap tags + sector jahan mile. Scan me bhavcopy turnover se prefilter hota hai. Rebuild: node scripts/build-universe.mjs",
+ "builtAt": "2026-12-03T14:30:05.992Z",
  "stocks": [
   {
    "s": "20MICRONS",
@@ -609,6 +609,12 @@
    "s": "AKSHAR",
    "n": "Akshar Spintex",
    "sec": "Textiles",
+   "cap": "Micro"
+  },
+  {
+   "s": "AKSHARCHEM",
+   "n": "AksharChem India",
+   "sec": "Chemicals",
    "cap": "Micro"
   },
   {
@@ -1650,18 +1656,6 @@
    "sec": "Chemicals",
    "cap": "Micro",
    "curated": true
-  },
-  {
-   "s": "BALAXI",
-   "n": "BALAXI PHARMACEUTICALS",
-   "sec": "Healthcare",
-   "cap": "Micro"
-  },
-  {
-   "s": "BALKRISHNA",
-   "n": "Balkrishna Paper Mills",
-   "sec": "Capital Goods",
-   "cap": "Micro"
   },
   {
    "s": "BALKRISIND",
@@ -3042,6 +3036,12 @@
    "cap": "Micro"
   },
   {
+   "s": "CRYSTALCP",
+   "n": "Crystal Crop Protection",
+   "sec": "Agri",
+   "cap": "Micro"
+  },
+  {
    "s": "CSBBANK",
    "n": "CSB Bank",
    "sec": "Financial Services",
@@ -3056,6 +3056,12 @@
   {
    "s": "CSM",
    "n": "CSM Technologies",
+   "sec": "Information Technology",
+   "cap": "Micro"
+  },
+  {
+   "s": "CTE",
+   "n": "Cambridge Technology Enterprises",
    "sec": "Information Technology",
    "cap": "Micro"
   },
@@ -3206,12 +3212,6 @@
    "s": "DCBBANK",
    "n": "DCB Bank",
    "sec": "Financial Services",
-   "cap": "Micro"
-  },
-  {
-   "s": "DCI",
-   "n": "Dc Infotech And Communication",
-   "sec": "Electronics / EMS",
    "cap": "Micro"
   },
   {
@@ -4337,6 +4337,12 @@
    "cap": "Micro"
   },
   {
+   "s": "FOODLINK",
+   "n": "Foodlink F&B Holdings (India)",
+   "sec": "Services",
+   "cap": "Micro"
+  },
+  {
    "s": "FOODSIN",
    "n": "Foods & Inns",
    "sec": "Fast Moving Consumer Goods",
@@ -5212,12 +5218,6 @@
    "s": "HAPPYFORGE",
    "n": "Happy Forgings",
    "sec": "Capital Goods",
-   "cap": "Micro"
-  },
-  {
-   "s": "HARDWYN",
-   "n": "Hardwyn India",
-   "sec": "Construction Materials",
    "cap": "Micro"
   },
   {
@@ -6607,6 +6607,12 @@
    "cap": "Micro"
   },
   {
+   "s": "JKSHAH",
+   "n": "J.K.Shah Commerce Education",
+   "sec": "Consumer Services",
+   "cap": "Micro"
+  },
+  {
    "s": "JKTYRE",
    "n": "JK Tyre & Industries",
    "sec": "Automobile and Auto Components",
@@ -7059,6 +7065,12 @@
    "cap": "Micro"
   },
   {
+   "s": "KICL",
+   "n": "Kalyani Investment Company",
+   "sec": "Capital Markets",
+   "cap": "Micro"
+  },
+  {
    "s": "KILITCH",
    "n": "Kilitch Drugs (India)",
    "sec": "Healthcare",
@@ -7225,6 +7237,12 @@
    "curated": true
   },
   {
+   "s": "KOTARISUG",
+   "n": "Kothari Sugars And Chemicals",
+   "sec": "Fast Moving Consumer Goods",
+   "cap": "Micro"
+  },
+  {
    "s": "KOTHARIPET",
    "n": "Kothari Petrochemicals",
    "sec": "Chemicals",
@@ -7351,6 +7369,12 @@
    "s": "KRN",
    "n": "KRN Heat Exchanger and Refrigeration",
    "sec": "Capital Goods",
+   "cap": "Micro"
+  },
+  {
+   "s": "KRONOX",
+   "n": "Kronox Lab Sciences",
+   "sec": "Chemicals",
    "cap": "Micro"
   },
   {
@@ -7875,6 +7899,12 @@
    "cap": "Mid"
   },
   {
+   "s": "MAHACOAL",
+   "n": "Mahanadi Coalfields",
+   "sec": "Oil Gas & Consumable Fuels",
+   "cap": "Micro"
+  },
+  {
    "s": "MAHAPEXLTD",
    "n": "Maha Rashtra Apex Corporation",
    "sec": "NBFC / Finance",
@@ -8375,6 +8405,12 @@
    "cap": "Micro"
   },
   {
+   "s": "MINALIND",
+   "n": "Minal Industries",
+   "sec": "Consumer Durables",
+   "cap": "Micro"
+  },
+  {
    "s": "MINDACORP",
    "n": "Minda Corporation",
    "sec": "Automobile and Auto Components",
@@ -8592,6 +8628,12 @@
    "cap": "Micro"
   },
   {
+   "s": "MPDL",
+   "n": "MPDL",
+   "sec": "Realty",
+   "cap": "Micro"
+  },
+  {
    "s": "MPHASIS",
    "n": "MphasiS",
    "sec": "Information Technology",
@@ -8614,6 +8656,12 @@
    "n": "MRF",
    "sec": "Automobile and Auto Components",
    "cap": "Mid"
+  },
+  {
+   "s": "MROTEK",
+   "n": "MRO-TEK Networks",
+   "sec": "Telecommunication",
+   "cap": "Micro"
   },
   {
    "s": "MRPL",
@@ -8743,6 +8791,12 @@
    "cap": "Micro"
   },
   {
+   "s": "MYSORPETRO",
+   "n": "Mysore Petro Chemicals",
+   "sec": "Chemicals",
+   "cap": "Micro"
+  },
+  {
    "s": "NACLIND",
    "n": "NACL Industries",
    "sec": "Agri",
@@ -8815,12 +8869,6 @@
    "sec": "Metals & Mining",
    "cap": "Mid",
    "curated": true
-  },
-  {
-   "s": "NATIONSTD",
-   "n": "National Standard (India)",
-   "sec": "Other",
-   "cap": "Micro"
   },
   {
    "s": "NAUKRI",
@@ -11992,9 +12040,21 @@
    "cap": "Micro"
   },
   {
+   "s": "SIGIND",
+   "n": "Signet Industries",
+   "sec": "Diversified",
+   "cap": "Micro"
+  },
+  {
    "s": "SIGMA",
    "n": "Sigma Solve",
    "sec": "Information Technology",
+   "cap": "Micro"
+  },
+  {
+   "s": "SIGMAADV",
+   "n": "SIGMA ADVANCED SYSTEMS",
+   "sec": "Capital Goods",
    "cap": "Micro"
   },
   {
@@ -12328,6 +12388,12 @@
    "s": "SPECTRUM",
    "n": "Spectrum Electrical Industries",
    "sec": "Capital Goods",
+   "cap": "Micro"
+  },
+  {
+   "s": "SPECTSTM",
+   "n": "Spectrum Talent Management",
+   "sec": "Services",
    "cap": "Micro"
   },
   {
@@ -12773,6 +12839,12 @@
    "cap": "Micro"
   },
   {
+   "s": "SUPTANERY",
+   "n": "Super Tannery",
+   "sec": "Consumer Durables",
+   "cap": "Micro"
+  },
+  {
    "s": "SURAJEST",
    "n": "Suraj Estate Developers",
    "sec": "Realty",
@@ -12882,6 +12954,12 @@
    "sec": "Chemicals",
    "cap": "Small",
    "curated": true
+  },
+  {
+   "s": "SWARAJ",
+   "n": "Swaraj Suiting",
+   "sec": "Textiles",
+   "cap": "Micro"
   },
   {
    "s": "SWARAJENG",
@@ -13232,18 +13310,6 @@
    "n": "Tenneco Clean Air India",
    "sec": "Automobile and Auto Components",
    "cap": "Small"
-  },
-  {
-   "s": "TERAI",
-   "n": "Terai Tea Company",
-   "sec": "Agri",
-   "cap": "Micro"
-  },
-  {
-   "s": "TERASOFT",
-   "n": "Tera Software",
-   "sec": "Information Technology",
-   "cap": "Micro"
   },
   {
    "s": "TEXINFRA",
@@ -13759,12 +13825,6 @@
    "cap": "Micro"
   },
   {
-   "s": "UFBL",
-   "n": "United Foodbrands",
-   "sec": "Consumer Services",
-   "cap": "Micro"
-  },
-  {
    "s": "UFLEX",
    "n": "UFLEX",
    "sec": "Capital Goods",
@@ -13811,12 +13871,6 @@
    "s": "UMESLTD",
    "n": "Usha Martin Education & Solutions",
    "sec": "Consumer Services",
-   "cap": "Micro"
-  },
-  {
-   "s": "UMIYA-MRO",
-   "n": "UMIYA BUILDCON",
-   "sec": "Realty",
    "cap": "Micro"
   },
   {
@@ -14113,6 +14167,12 @@
    "s": "VEEGALAND",
    "n": "Veegaland Developers",
    "sec": "Realty",
+   "cap": "Micro"
+  },
+  {
+   "s": "VELJAN",
+   "n": "Veljan Denison",
+   "sec": "Capital Goods",
    "cap": "Micro"
   },
   {
