@@ -346,7 +346,8 @@ async function main() {
   if (staleDisplay) console.log(`Session ${sessionDate} processed tha, par nayi bhavcopy (${bhavDateStr}) aa gayi — display refresh.`);
 
   // --- universe fetch (concurrency 4) ---
-  const fullUniverse = JSON.parse(readFileSync(join(ROOT, 'universe.json'), 'utf8')).stocks;
+  // t2t (BE series ke naye IPO) aur sme entries sirf /note ke naam-pehchaan ke liye hain — scan nahi
+  const fullUniverse = JSON.parse(readFileSync(join(ROOT, 'universe.json'), 'utf8')).stocks.filter(u => !u.t2t && !u.sme);
   // Universe ab poori NSE list (~2000) hai. Har roz sabki 1-saal history laana bhaari hai,
   // isliye bhavcopy ke AAJ ke turnover se prefilter: jo aaj ₹2 Cr bhi nahi hue, wo
   // ₹5 Cr ka 20-din average kabhi paas nahi karega. Bhavcopy na mile to index-tagged

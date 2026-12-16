@@ -21,6 +21,24 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36';
 
 const EQUITY_LIST = 'https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv';
+// NSE Emerge (SME) ki alag list — sirf NAYE IPO uthate hain (neeche NEW_IPO_DAYS)
+const SME_LIST = 'https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv';
+
+// Naye IPO jo EQ series me NAHI hote, unhe bhi universe me rakho (16 Dec 2026):
+//  - chhote mainboard IPO pehle T2T (BE series) me list hote hain → pehle chhoot jaate the
+//    (misaal: Jindal Supreme JSIPL, 23 Sep 2026)
+//  - SME IPO NSE Emerge ki alag list me hote hain
+// Kyun: /note ka stock-matcher aur Stocks DB isi universe se naam pehchaante hain — creator
+// naye IPO pe roz baat karta hai. Ye entries 't2t' / 'sme' flag ke saath aati hain aur
+// scan.mjs inhe SKIP karta hai (dashboard picks pe koi asar nahi).
+const NEW_IPO_DAYS = 365;
+const MON = { JAN: 0, FEB: 1, MAR: 2, APR: 3, MAY: 4, JUN: 5, JUL: 6, AUG: 7, SEP: 8, OCT: 9, NOV: 10, DEC: 11 };
+function listingDate(str) {            // '23-SEP-2026' ya '16-Dec-26'
+  const [d, m, y] = (str || '').split('-');
+  if (!d || !(m?.toUpperCase() in MON)) return null;
+  const yy = +y < 100 ? 2000 + +y : +y;
+  return new Date(Date.UTC(yy, MON[m.toUpperCase()], +d));
+}
 
 // Sector/industry ke liye (in me industry column hoti hai)
 const SECTOR_LISTS = [
@@ -93,7 +111,10 @@ async function main() {
   for (const line of eqLines.slice(1)) {
     const f = line.split(',').map(x => x.trim());
     const [symbol, name, series] = f;
-    if (series !== 'EQ') continue;             // sirf normal equity (T2T/BE nahi)
+    // sirf normal equity — T2T/BE sirf tab jab NAYA listing ho (naya IPO, upar dekho)
+    const listed = listingDate(f[3]);
+    const newListing = listed && (Date.now() - listed) / 864e5 <= NEW_IPO_DAYS;
+    if (series !== 'EQ' && !(series === 'BE' && newListing)) continue;
     if (!symbol || NOT_A_STOCK.test(name)) continue;
     const nseSec = curated.get(symbol) || secMap.get(symbol);
     stocks.push({
@@ -101,12 +122,36 @@ async function main() {
       n: name.replace(/\s+(Limited|Ltd\.?)$/i, ''),
       sec: nseSec ? canon(nseSec) : 'Other',
       cap: capMap.get(symbol) || 'Micro',
-      ...(curated.has(symbol) ? { curated: true } : {})
+      ...(curated.has(symbol) ? { curated: true } : {}),
+      ...(series === 'BE' ? { t2t: true, listed: listed.toISOString().slice(0, 10) } : {})
     });
   }
+
+  // 4b) NSE Emerge (SME) ke NAYE IPO — list na mile to chup-chaap aage (purana behaviour)
+  const have = new Set(stocks.map(s => s.s));
+  let smeAdded = 0;
+  for (const line of (await fetchCsv(SME_LIST)).slice(1)) {
+    const f = line.split(',').map(x => x.trim());
+    const [symbol, name, series] = f;
+    const listed = listingDate(f[3]);
+    if (!symbol || have.has(symbol) || !listed) continue;
+    if ((Date.now() - listed) / 864e5 > NEW_IPO_DAYS) continue;
+    if (series !== 'SM' && series !== 'ST') continue;
+    stocks.push({
+      s: symbol,
+      n: name.replace(/\s+(Limited|Ltd\.?)$/i, ''),
+      sec: curated.has(symbol) ? canon(curated.get(symbol)) : 'Other',
+      cap: 'Micro',
+      ...(curated.has(symbol) ? { curated: true } : {}),
+      sme: true, listed: listed.toISOString().slice(0, 10)
+    });
+    smeAdded++;
+  }
+  const t2tAdded = stocks.filter(s => s.t2t).length;
+  console.log(`naye IPO (EQ ke bahar, ${NEW_IPO_DAYS} din): T2T/BE ${t2tAdded} · SME ${smeAdded}`);
   stocks.sort((a, b) => a.s.localeCompare(b.s));
   const write = () => writeFileSync(join(ROOT, 'universe.json'), JSON.stringify({
-    note: `POORI NSE EQ list (${stocks.length} stocks) — cap tags + sector jahan mile. Scan me bhavcopy turnover se prefilter hota hai. Rebuild: node scripts/build-universe.mjs`,
+    note: `POORI NSE EQ list + pichhle ${NEW_IPO_DAYS} din ke naye IPO jo EQ me nahi (t2t = BE series, sme = NSE Emerge; scan inhe skip karta hai) — ${stocks.length} stocks, cap tags + sector jahan mile. Scan me bhavcopy turnover se prefilter hota hai. Rebuild: node scripts/build-universe.mjs`,
     builtAt: new Date().toISOString(),
     stocks
   }, null, 1));

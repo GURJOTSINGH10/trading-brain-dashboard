@@ -520,7 +520,7 @@ function tradeCost(buyVal, sellVal) {
 // ---------- main ----------
 async function main() {
   console.log(`Backtest: pichhle ${WINDOW} trading days | rules = scan.mjs live wale`);
-  const universe = JSON.parse(readFileSync(join(ROOT, 'universe.json'), 'utf8')).stocks;
+  const universe = JSON.parse(readFileSync(join(ROOT, 'universe.json'), 'utf8')).stocks.filter(u => !u.t2t && !u.sme); // naye IPO entries (t2t/sme) sirf naam-pehchaan ke liye
 
   const raw = await loadCharts(universe);
   const nifty = await fetchChart('^NSEI');

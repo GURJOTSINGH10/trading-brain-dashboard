@@ -57,7 +57,7 @@ C:\Users\gk379\Projects\trading-brain\
     ├── data.js               ← AUTO-GENERATED har scan pe (haath mat lagana)
     ├── journal.json          ← CHALU portfolio (FY 26-27, ₹6L) — startCapital + sizeByGear + closed + positions
     ├── strategy-test.json    ← 5-saal ka strategy proof (₹1L, Mar 2026 tak) — summary + curve
-    ├── universe.json         ← POORI NSE EQ list ~2075 + cap + sector tags (AUTO-refresh har 10 din)
+    ├── universe.json         ← POORI NSE EQ list ~2445 + cap + sector tags (AUTO-refresh har 10 din) + pichhle 365 din ke naye IPO jo EQ me nahi (t2t = BE series, sme = NSE Emerge) — sirf /note ke naam-pehchaan ke liye, scan/backtest inhe skip karte hain (16 Dec 2026)
     ├── industry-cache.json   ← Yahoo se laaya har stock ka industry (sector fill ke liye) — commit hota hai
     ├── index-flat-backup.html, index-old-backup.html ← purane UI designs
     ├── .cache\               ← gitignored: backtest ka 2-saal chart cache + report
