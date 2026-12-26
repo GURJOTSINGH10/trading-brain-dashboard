@@ -1,6 +1,6 @@
 {
- "note": "POORI NSE EQ list + pichhle 365 din ke naye IPO jo EQ me nahi (t2t = BE series, sme = NSE Emerge; scan inhe skip karta hai) — 2565 stocks, cap tags + sector jahan mile. Scan me bhavcopy turnover se prefilter hota hai. Rebuild: node scripts/build-universe.mjs",
- "builtAt": "2026-12-16T05:56:23.232Z",
+ "note": "POORI NSE EQ list + pichhle 365 din ke naye IPO jo EQ me nahi (t2t = BE series, sme = NSE Emerge; scan inhe skip karta hai) — 2577 stocks, cap tags + sector jahan mile. Scan me bhavcopy turnover se prefilter hota hai. Rebuild: node scripts/build-universe.mjs",
+ "builtAt": "2026-12-26T08:15:23.743Z",
  "stocks": [
   {
    "s": "20MICRONS",
@@ -200,6 +200,12 @@
    "cap": "Micro"
   },
   {
+   "s": "ABMINTLLTD",
+   "n": "ABM International",
+   "sec": "Chemicals",
+   "cap": "Micro"
+  },
+  {
    "s": "ABMKNO",
    "n": "ABM Knowledgeware",
    "sec": "Other",
@@ -345,6 +351,14 @@
    "curated": true
   },
   {
+   "s": "ADD",
+   "n": "Alps Digital Devices",
+   "sec": "Other",
+   "cap": "Micro",
+   "sme": true,
+   "listed": "2026-12-22"
+  },
+  {
    "s": "ADDIND",
    "n": "Addi Industries",
    "sec": "Textiles",
@@ -458,12 +472,6 @@
   {
    "s": "AEROFLEX",
    "n": "Aeroflex Industries",
-   "sec": "Capital Goods",
-   "cap": "Micro"
-  },
-  {
-   "s": "AERONEU",
-   "n": "Aeroflex Neu",
    "sec": "Capital Goods",
    "cap": "Micro"
   },
@@ -856,6 +864,12 @@
    "curated": true
   },
   {
+   "s": "AMDIND",
+   "n": "AMD Industries",
+   "sec": "Capital Goods",
+   "cap": "Micro"
+  },
+  {
    "s": "AMJLAND",
    "n": "Amj Land Holdings",
    "sec": "Realty",
@@ -923,6 +937,12 @@
    "s": "ANIKINDS",
    "n": "Anik Industries",
    "sec": "Consumer Services",
+   "cap": "Micro"
+  },
+  {
+   "s": "ANMOL",
+   "n": "Anmol India",
+   "sec": "Oil Gas & Consumable Fuels",
    "cap": "Micro"
   },
   {
@@ -1063,6 +1083,12 @@
    "cap": "Micro"
   },
   {
+   "s": "APPLCONTNR",
+   "n": "APPL Containers",
+   "sec": "Capital Goods",
+   "cap": "Micro"
+  },
+  {
    "s": "APSISAERO",
    "n": "Apsis Aerocom",
    "sec": "Other",
@@ -1104,6 +1130,12 @@
    "s": "ARCL",
    "n": "ARCL Organics",
    "sec": "Chemicals",
+   "cap": "Micro"
+  },
+  {
+   "s": "ARCOTECH",
+   "n": "Arcotech",
+   "sec": "Capital Goods",
    "cap": "Micro"
   },
   {
@@ -1316,14 +1348,6 @@
    "listed": "2026-09-07"
   },
   {
-   "s": "ASHWINI",
-   "n": "Ashwini Container Movers",
-   "sec": "Other",
-   "cap": "Micro",
-   "sme": true,
-   "listed": "2025-12-19"
-  },
-  {
    "s": "ASIANENE",
    "n": "Asian Energy Services",
    "sec": "Oil Gas & Consumable Fuels",
@@ -1457,6 +1481,12 @@
    "s": "ATLASCYCLE",
    "n": "Atlas Cycles (Haryana)",
    "sec": "Hotels / Travel",
+   "cap": "Micro"
+  },
+  {
+   "s": "ATOMBERG",
+   "n": "Atomberg Technologies",
+   "sec": "Consumer Durables",
    "cap": "Micro"
   },
   {
@@ -2163,7 +2193,9 @@
    "s": "BI",
    "n": "Bilcare",
    "sec": "Other",
-   "cap": "Micro"
+   "cap": "Micro",
+   "t2t": true,
+   "listed": "2026-04-20"
   },
   {
    "s": "BIGBLOC",
@@ -2181,6 +2213,12 @@
    "s": "BIL",
    "n": "Bhartiya International",
    "sec": "Consumer Durables",
+   "cap": "Micro"
+  },
+  {
+   "s": "BILVYAPAR",
+   "n": "BIL VYAPAR",
+   "sec": "Chemicals",
    "cap": "Micro"
   },
   {
@@ -2687,6 +2725,12 @@
    "cap": "Micro"
   },
   {
+   "s": "CARLINDIA",
+   "n": "Carlsberg India",
+   "sec": "Fast Moving Consumer Goods",
+   "cap": "Micro"
+  },
+  {
    "s": "CARRARO",
    "n": "Carraro India",
    "sec": "Automobile and Auto Components",
@@ -2839,9 +2883,7 @@
    "s": "CFEL",
    "n": "Confidence Futuristic Energetech",
    "sec": "Oil Gas & Consumable Fuels",
-   "cap": "Micro",
-   "t2t": true,
-   "listed": "2026-08-17"
+   "cap": "Micro"
   },
   {
    "s": "CGCL",
@@ -3410,6 +3452,14 @@
    "cap": "Micro"
   },
   {
+   "s": "DASRA",
+   "n": "Dasra Healthcare",
+   "sec": "Other",
+   "cap": "Micro",
+   "sme": true,
+   "listed": "2026-12-22"
+  },
+  {
    "s": "DATAMATICS",
    "n": "Datamatics Global Services",
    "sec": "Information Technology",
@@ -3541,9 +3591,7 @@
    "s": "DEEP",
    "n": "Deep Polymers",
    "sec": "Chemicals",
-   "cap": "Micro",
-   "t2t": true,
-   "listed": "2026-08-17"
+   "cap": "Micro"
   },
   {
    "s": "DEEPA",
@@ -3746,12 +3794,6 @@
    "s": "DIGITIDE",
    "n": "Digitide Solutions",
    "sec": "Services",
-   "cap": "Micro"
-  },
-  {
-   "s": "DIGJAMLMTD",
-   "n": "Digjam",
-   "sec": "Textiles",
    "cap": "Micro"
   },
   {
@@ -3990,7 +4032,9 @@
    "s": "EBIX",
    "n": "EBIX",
    "sec": "Information Technology",
-   "cap": "Micro"
+   "cap": "Micro",
+   "t2t": true,
+   "listed": "2026-08-17"
   },
   {
    "s": "ECLERX",
@@ -4478,14 +4522,6 @@
    "curated": true
   },
   {
-   "s": "EXIMROUTES",
-   "n": "Exim Routes",
-   "sec": "Other",
-   "cap": "Micro",
-   "sme": true,
-   "listed": "2025-12-19"
-  },
-  {
    "s": "EXPLEOSOL",
    "n": "Expleo Solutions",
    "sec": "Information Technology",
@@ -4571,6 +4607,12 @@
    "s": "FERMENTA",
    "n": "Fermenta Biotech",
    "sec": "Other",
+   "cap": "Micro"
+  },
+  {
+   "s": "FIBE",
+   "n": "Social Worth Technologies",
+   "sec": "NBFC / Finance",
    "cap": "Micro"
   },
   {
@@ -5078,12 +5120,6 @@
    "curated": true
   },
   {
-   "s": "GLFL",
-   "n": "Gujarat Lease Financing",
-   "sec": "Other",
-   "cap": "Micro"
-  },
-  {
    "s": "GLOBALE",
    "n": "Globale Tessile",
    "sec": "Textiles",
@@ -5316,9 +5352,7 @@
    "s": "GRADIENTE",
    "n": "Gradiente Infotainment",
    "sec": "Media & Entertainment",
-   "cap": "Micro",
-   "t2t": true,
-   "listed": "2026-05-08"
+   "cap": "Micro"
   },
   {
    "s": "GRANDOAK",
@@ -5355,9 +5389,7 @@
    "s": "GRAVISSHO",
    "n": "Graviss Hospitality",
    "sec": "Other",
-   "cap": "Micro",
-   "t2t": true,
-   "listed": "2026-04-20"
+   "cap": "Micro"
   },
   {
    "s": "GRAVITA",
@@ -5623,6 +5655,14 @@
    "n": "Hariom Pipe Industries",
    "sec": "Metals & Mining",
    "cap": "Micro"
+  },
+  {
+   "s": "HARITIND",
+   "n": "Harit Industries",
+   "sec": "Other",
+   "cap": "Micro",
+   "sme": true,
+   "listed": "2026-12-24"
   },
   {
    "s": "HARRMALAYA",
@@ -6039,6 +6079,12 @@
    "s": "HORIZONIND",
    "n": "Horizon Industrial Parks",
    "sec": "Realty",
+   "cap": "Micro"
+  },
+  {
+   "s": "HOTELPOLO",
+   "n": "Hotel Polo Towers",
+   "sec": "Hotels / Travel",
    "cap": "Micro"
   },
   {
@@ -7818,6 +7864,12 @@
    "cap": "Micro"
   },
   {
+   "s": "KRISHNAGVK",
+   "n": "KRISHNA GVK LUXURY HOTELS",
+   "sec": "Hotels / Travel",
+   "cap": "Micro"
+  },
+  {
    "s": "KRITI",
    "n": "Kriti Industries (India)",
    "sec": "Construction Materials",
@@ -7911,6 +7963,12 @@
    "cap": "Micro"
   },
   {
+   "s": "KSR",
+   "n": "KSR Footwear",
+   "sec": "Consumer Durables",
+   "cap": "Micro"
+  },
+  {
    "s": "KTKBANK",
    "n": "The Karnataka Bank",
    "sec": "Financial Services",
@@ -7938,9 +7996,7 @@
    "s": "LADDERUP",
    "n": "Ladderup Finance",
    "sec": "Capital Markets",
-   "cap": "Micro",
-   "t2t": true,
-   "listed": "2026-08-17"
+   "cap": "Micro"
   },
   {
    "s": "LAGNAM",
@@ -7958,6 +8014,12 @@
    "s": "LAKSHMIMIL",
    "n": "Lakshmi Mills Company",
    "sec": "Textiles",
+   "cap": "Micro"
+  },
+  {
+   "s": "LALBABA",
+   "n": "Lalbaba Engineering",
+   "sec": "Railways",
    "cap": "Micro"
   },
   {
@@ -8506,12 +8568,6 @@
    "cap": "Micro"
   },
   {
-   "s": "MANAKSIA",
-   "n": "Manaksia",
-   "sec": "Capital Goods",
-   "cap": "Micro"
-  },
-  {
    "s": "MANAKSTEEL",
    "n": "Manaksia Steels",
    "sec": "Metals & Mining",
@@ -8636,14 +8692,6 @@
    "cap": "Micro"
   },
   {
-   "s": "MARC",
-   "n": "Marc Technocrats",
-   "sec": "Other",
-   "cap": "Micro",
-   "sme": true,
-   "listed": "2025-12-24"
-  },
-  {
    "s": "MARICO",
    "n": "Marico",
    "sec": "Fast Moving Consumer Goods",
@@ -8717,9 +8765,7 @@
    "s": "MATANGI",
    "n": "Matangi Rubber",
    "sec": "Automobile and Auto Components",
-   "cap": "Micro",
-   "t2t": true,
-   "listed": "2026-12-08"
+   "cap": "Micro"
   },
   {
    "s": "MATRIMONY",
@@ -8785,12 +8831,6 @@
    "cap": "Micro"
   },
   {
-   "s": "MBLINFRA",
-   "n": "MBL Infrastructure",
-   "sec": "Construction",
-   "cap": "Micro"
-  },
-  {
    "s": "MCCHRLS-B",
    "n": "Mac Charles India",
    "sec": "Other",
@@ -8830,6 +8870,12 @@
   {
    "s": "MEDIASSIST",
    "n": "Medi Assist Healthcare Services",
+   "sec": "Healthcare",
+   "cap": "Micro"
+  },
+  {
+   "s": "MEDICAMEQ",
+   "n": "Medicamen Biotech",
    "sec": "Healthcare",
    "cap": "Micro"
   },
@@ -9010,12 +9056,6 @@
    "s": "MINDTECK",
    "n": "Mindteck (India)",
    "sec": "Information Technology",
-   "cap": "Micro"
-  },
-  {
-   "s": "MIRZAINT",
-   "n": "Mirza International",
-   "sec": "Consumer Durables",
    "cap": "Micro"
   },
   {
@@ -9202,9 +9242,7 @@
    "s": "MONOMARK",
    "n": "Monomark Engineering (India)",
    "sec": "Capital Goods",
-   "cap": "Micro",
-   "t2t": true,
-   "listed": "2026-12-09"
+   "cap": "Micro"
   },
   {
    "s": "MONTECARLO",
@@ -9343,6 +9381,12 @@
    "s": "MUKESHB",
    "n": "Mukesh Babu Financial Services",
    "sec": "Capital Markets",
+   "cap": "Micro"
+  },
+  {
+   "s": "MUKKA",
+   "n": "Mukka Proteins",
+   "sec": "Fast Moving Consumer Goods",
    "cap": "Micro"
   },
   {
@@ -10522,7 +10566,9 @@
    "s": "PERMAGN",
    "n": "Permanent Magnets",
    "sec": "Capital Goods",
-   "cap": "Micro"
+   "cap": "Micro",
+   "t2t": true,
+   "listed": "2026-08-17"
   },
   {
    "s": "PERNIASPOP",
@@ -11022,6 +11068,12 @@
    "listed": "2026-09-04"
   },
   {
+   "s": "PRISMOYO",
+   "n": "Oravel Stays",
+   "sec": "Hotels / Travel",
+   "cap": "Micro"
+  },
+  {
    "s": "PRISMX",
    "n": "Prismx Global Ventures",
    "sec": "Capital Markets",
@@ -11231,6 +11283,12 @@
    "s": "RADAAN",
    "n": "Radaan Mediaworks India",
    "sec": "Media & Entertainment",
+   "cap": "Micro"
+  },
+  {
+   "s": "RADHIKAJWE",
+   "n": "Radhika Jeweltech",
+   "sec": "Consumer Durables",
    "cap": "Micro"
   },
   {
@@ -12605,6 +12663,12 @@
    "cap": "Micro"
   },
   {
+   "s": "SHEKHAWATI",
+   "n": "Shekhawati Industries",
+   "sec": "Textiles",
+   "cap": "Micro"
+  },
+  {
    "s": "SHEMAROO",
    "n": "Shemaroo Entertainment",
    "sec": "Media & Entertainment",
@@ -12891,6 +12955,12 @@
    "cap": "Micro"
   },
   {
+   "s": "SIKKO",
+   "n": "Sikko Industries",
+   "sec": "Agri",
+   "cap": "Micro"
+  },
+  {
    "s": "SIL",
    "n": "Standard Industries",
    "sec": "Textiles",
@@ -12906,6 +12976,12 @@
    "s": "SILINV",
    "n": "SIL Investments",
    "sec": "Capital Markets",
+   "cap": "Micro"
+  },
+  {
+   "s": "SILLVERTON",
+   "n": "Sillverton Industries",
+   "sec": "Forest Materials",
    "cap": "Micro"
   },
   {
@@ -13583,12 +13659,6 @@
    "cap": "Micro"
   },
   {
-   "s": "SUMEETINDS",
-   "n": "Sumeet Industries",
-   "sec": "Textiles",
-   "cap": "Micro"
-  },
-  {
    "s": "SUMICHEM",
    "n": "Sumitomo Chemical India",
    "sec": "Chemicals",
@@ -13829,6 +13899,12 @@
    "curated": true
   },
   {
+   "s": "SVATANTRA",
+   "n": "Svatantra Microfin",
+   "sec": "NBFC / Finance",
+   "cap": "Micro"
+  },
+  {
    "s": "SVGLOBAL",
    "n": "S V Global Mill",
    "sec": "Realty",
@@ -13957,12 +14033,6 @@
    "s": "TAINWALCHM",
    "n": "Tainwala Chemical and Plastic (I)",
    "sec": "Chemicals",
-   "cap": "Micro"
-  },
-  {
-   "s": "TAJGVK",
-   "n": "Taj GVK Hotels & Resorts",
-   "sec": "Hotels / Travel",
    "cap": "Micro"
   },
   {
@@ -14194,12 +14264,6 @@
    "cap": "Micro"
   },
   {
-   "s": "TECILCHEM",
-   "n": "TECIL Chemicals and Hydro Power",
-   "sec": "Other",
-   "cap": "Micro"
-  },
-  {
    "s": "TEGA",
    "n": "Tega Industries",
    "sec": "Capital Goods",
@@ -14356,12 +14420,6 @@
    "s": "TI",
    "n": "Tilaknagar Industries",
    "sec": "Fast Moving Consumer Goods",
-   "cap": "Micro"
-  },
-  {
-   "s": "TICL",
-   "n": "Twamev Construction and Infrastructure",
-   "sec": "Construction",
    "cap": "Micro"
   },
   {
@@ -14798,6 +14856,12 @@
    "s": "UGROCAP",
    "n": "Ugro Capital",
    "sec": "NBFC / Finance",
+   "cap": "Micro"
+  },
+  {
+   "s": "UJINPHARMA",
+   "n": "Ujin Pharma",
+   "sec": "Chemicals",
    "cap": "Micro"
   },
   {
@@ -15331,12 +15395,6 @@
    "listed": "2026-09-17"
   },
   {
-   "s": "VINYLINDIA",
-   "n": "Vinyl Chemicals (India)",
-   "sec": "Chemicals",
-   "cap": "Micro"
-  },
-  {
    "s": "VIPCLOTHNG",
    "n": "VIP Clothing",
    "sec": "Textiles",
@@ -15633,6 +15691,14 @@
    "cap": "Micro",
    "sme": true,
    "listed": "2026-11-27"
+  },
+  {
+   "s": "WCART-RE",
+   "n": "Womancart Ltd-RE",
+   "sec": "Other",
+   "cap": "Micro",
+   "sme": true,
+   "listed": "2026-12-17"
   },
   {
    "s": "WCIL",
